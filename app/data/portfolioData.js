@@ -113,7 +113,7 @@ export const skillsData = [
   },
   {
     category: "Languages",
-    skills: ["Bengali (Native)", "English (C1)", "Hindi (B2-C1)"],
+    skills: ["Bengali (Native)", "English (IELTS=6.0)", "Hindi (B2-C1)"],
   },
 ];
 
@@ -164,7 +164,7 @@ export const researchData = {
       date: "2025",
       status: "Published",
       description: "Meta-learning model for low-data river water quality analysis in the northeastern region of Bangladesh.",
-      doi: "",
+      doi: "https://doi.org/10.13140/RG.2.2.25996.78721",
       link: "",
     },
     {
@@ -177,7 +177,7 @@ export const researchData = {
       date: "2025",
       status: "Published",
       description: "A comparative study of machine learning models for PM₁₀ prediction using meteorological variables across major cities in Bangladesh.",
-      doi: "",
+      doi: "https://doi.org/10.13140/RG.2.2.10897.29280",
       link: "",
     },
     {
@@ -224,12 +224,12 @@ export const researchData = {
       authors: "Hassan, M., Mehjabin, F., Nafees, A. A., Paul, A., Chowdhury, M. A. H., et al.",
       year: "2024",
       conference: "13th Asia-Pacific Conference on Transportation and the Environment (APTE 2024)",
-      publisher: "APTE",
+      publisher: "Springer",
       location: "National University of Singapore, Singapore",
       date: "July 8–10, 2024",
       status: "Published",
       description: "A study on the impact of the newly constructed metro rail in Dhaka on travel behavior.",
-      doi: "",
+      doi: "https://link.springer.com/chapter/10.1007/978-981-96-9642-0_9",
       link: "",
     },
     {
@@ -242,7 +242,7 @@ export const researchData = {
       date: "Dec. 19–21, 2025",
       status: "Accepted",
       description: "Machine learning approaches to classify and predict water quality status in the Surma River.",
-      doi: "",
+      doi: "https://doi.org/10.13140/RG.2.2.11578.86721",
       link: "",
     },
     {
@@ -255,7 +255,7 @@ export const researchData = {
       date: "Dec. 19–21, 2025",
       status: "Accepted",
       description: "Evaluating industrial impact on surface water quality in Dhaka and Sylhet rivers, Bangladesh: A machine learning approach.",
-      doi: "",
+      doi: "https://doi.org/10.13140/RG.2.2.29194.94404",
       link: "",
     },
     {
@@ -281,7 +281,7 @@ export const researchData = {
       date: "Dec. 19–21, 2025",
       status: "Accepted",
       description: "Machine learning-based flood hazard classification using climate parameters with threshold-based early warning for flood risk management in Bangladesh.",
-      doi: "",
+      doi: "https://doi.org/10.13140/RG.2.2.35066.96966",
       link: "",
     },
   ],
